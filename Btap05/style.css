@@ -1,0 +1,253 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: rgb(240, 243, 245);
+}
+header{
+    background-color: rgb(41, 104, 152);
+    text-align: center;
+    color:white;
+    padding:50px;
+    margin-bottom: 60px;
+}
+nav{
+    background-color: rgb(12, 69, 92);
+    padding:22px;
+    position: absolute;
+    position: fixed;
+    top:0;
+    left:0;
+    right:0;
+}
+nav a{
+    text-decoration: none;
+    color:white;
+    padding:10px;
+    font-size: 13.5px;
+    font-weight:bolder ;
+}
+.thu-vien{
+    margin-top:80px;
+    margin-bottom:50px;
+}
+h1{
+    margin-bottom:20px;
+    font-size: 75px;
+}
+.kham-pha{
+    margin-bottom:60px;
+    font-size: 20px;
+}
+span{
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    background-color: rgb(20, 134, 196);
+    border-radius: 50%;    
+}
+.start_01{
+    padding:15px 25px;
+    background-color: rgb(20, 134, 196);
+    border: 1px solid rgb(20, 134, 196);
+    border-radius: 5px;
+    margin-right:20px;
+    transition: all 0.3s ease;
+}
+.start_01 a{
+    text-decoration: none;
+    color:white;
+    display: inline-block;
+}
+.start_01:hover{
+    transform: translateY(-15px);
+}
+.start_02{
+    padding:15px 25px;
+    background-color: rgb(41, 104, 152);
+    border: 1.5px solid white;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+.start_02 a{
+    text-decoration: none;
+    color:white;
+    display: inline-block;
+    transform: ;
+}
+.start_02:hover{
+     transform: translateY(15px);
+}
+.gioi-thieu{
+    margin-left: 80px;
+    margin-bottom: 30px;
+}
+.gioi_thieu{
+    margin-bottom: 30px;
+    font-size: 35px;
+    color:rgb(59, 150, 196);
+}
+.time-01{
+    color: rgb(59, 150, 196);
+    margin-bottom:10px;
+    font-size: 18px;
+}
+.time{
+    font-size: 12px;
+    color:rgb(69, 65, 59);
+    margin-bottom: 20px;
+}
+.content{
+    background-color: white;
+    padding: 30px;
+    margin: 50px;
+    border-radius: 10px;
+    font-size: 12px;
+    margin-left: 80px;
+}
+.project{
+    text-align: center;
+    background-color: white;
+    padding:70px 0px ;
+}
+.project_v2{
+    font-size: 35px;
+    color:rgb(6, 38, 53);
+}
+.project_v3{
+}
+div img{
+    margin-top:50px;
+    width:15%;
+    height: 300px;
+    transition: all 0.3s ease;
+    padding: 8px;
+    border-radius: 15px;
+}
+img:hover{
+    transform: scale(1.2);
+}
+.tinh-nang{
+    margin-top:70px;
+    margin-bottom: 40px;
+    font-size: 35px;
+    color:rgb(6, 38, 53);
+    text-align: center;
+}
+.tinh_nang{
+    background-color: white;
+    padding: 50px;
+    margin: 22px;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-left: 80px;
+    border: 1.2px solid rgb(100, 173, 215);
+    transition: all 0.6s ease;
+}
+.tinh_nang:hover{
+    transform:translateX(-30px);
+}
+.tnang{
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+.t_nang{
+    line-height: 1.5;
+}
+#from{
+    background-color: white;
+    margin-left: 30px;
+    padding:50px;
+    border-radius: 5px;
+    line-height: 1.6;
+}
+.dang-ky{
+    text-align: center;
+    color: rgb(44, 62, 80);
+    font-size: 35px;
+}
+.tt:focus{
+    border:1px solid rgb(51, 117, 143)
+}
+input[type="text"],
+input[type="email"],
+select, 
+textarea {
+    width: 100%;         
+    padding: 12px;       
+    font-size: 14px;    
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.title{
+    font-size: 12px;  
+}
+.submit{
+    width: 100%;
+    padding: 10px;
+    color:white;
+    background-color: rgb(227, 111, 85);
+    border:none;
+    border-radius: 5px;
+}
+.benefit{
+    background-color: white;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    padding:50px
+}
+.loi-ich{
+    margin-bottom: 20px;
+    color:rgb(223, 78, 78);
+    font-size: 35px;
+}
+.reactJS{
+    background-color: rgb(241, 199, 174);
+    padding:20px;
+    border-left: 5px solid rgb(210, 82, 8);
+}
+table {
+    width: 100%;
+    border-collapse: collapse; 
+    margin: 20px 0;
+}
+.tr_01 {
+    background-color: rgb(211, 72, 54); 
+    color: white;              
+}
+.tr_01 th {
+    padding: 20px;
+    text-align: left;
+}
+td {
+    padding: 20px;          
+    border-bottom: 1px solid rgb(238, 238, 238); 
+    color: #333333;       
+}
+.tr_02 {
+    background-color: rgb(255, 255, 255);
+}
+
+.tr_03 {
+    background-color: #f9f9f9;
+}
+table tr:hover {
+    background-color: rgb(253, 229, 229);
+    transition: 0.3s;
+}
+footer{
+    background-color: rgb(35, 68, 105);
+    color:rgb(239, 234, 234);
+    text-align: center;
+    font-size:14px;
+    padding:50px;
+    line-height: 1.8;
+}
+hr{
+    color:rgb(103, 105, 107);
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
